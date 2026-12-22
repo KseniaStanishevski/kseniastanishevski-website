@@ -1,0 +1,34 @@
+media:
+  input: img/glimpses
+  output: /img/glimpses
+
+content:
+  - name: glimpses
+    label: Glimpses
+    type: file
+    path: content/glimpses.json
+    list: true
+    fields:
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: place
+        label: Place
+        type: string
+      - name: title
+        label: Title (optional)
+        type: string
+      - name: text
+        label: Text
+        type: text
+      - name: images
+        label: Photos (optional)
+        type: image
+        options:
+          multiple: { max: 8 }
+      - name: tag
+        label: Tag
+        type: select
+        options:
+          values: [story, image, idea, travel]
